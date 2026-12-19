@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "src/app/api/events/[id]/uploads/[photoId]/process/route.ts": {
+      "maxDuration": 60,
+      "memory": 1536
+    },
+    "src/app/api/gallery/[token]/zip/route.ts": {
+      "maxDuration": 60,
+      "memory": 1536
+    },
+    "src/app/api/events/[id]/qr/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}

@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #09090b;
+  --foreground: #faf8f5;
+  --card: #141418;
+  --card-foreground: #faf8f5;
+  --primary: #c9a24d;
+  --primary-foreground: #09090b;
+  --secondary: #1f1f26;
+  --secondary-foreground: #faf8f5;
+  --muted: #18181d;
+  --muted-foreground: #a8a29e;
+  --border: rgba(201, 162, 77, 0.22);
+  --input: rgba(250, 248, 245, 0.14);
+  --ring: #c9a24d;
+  --destructive: #dc2626;
+  --destructive-foreground: #faf8f5;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.luxury-gradient-text {
+  background: linear-gradient(135deg, #f3e2b3 0%, #c9a24d 50%, #9c782d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.luxury-card {
+  background: linear-gradient(180deg, rgba(22, 22, 27, 0.96) 0%, rgba(14, 14, 18, 0.98) 100%);
+  border: 1px solid rgba(201, 162, 77, 0.2);
+}
+
+/* Smooth mobile scrolling and touch feedback */
+@media (hover: none) {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
